@@ -1,0 +1,19 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Large data / raw inputs (kept locally, not in git)
+data/BS06-9313-8_Tumor/
+data/processed/*.h5ad
+*.svs
+RDSfiles/**/*.rds
+RDSfiles/**/*.RDS
+
+# Derived outputs (regenerable from scripts)
+plot/
+result/
+
+# Local Claude Code permissions (machine-specific)
+.claude/settings.local.json
